@@ -2,6 +2,10 @@
 
 A WebXR-powered robotic arm factory simulation with 4-DOF manipulators, physics-based gripping, computer vision, and multi-user synchronization. Built with Three.js, cannon-es, and Express.
 
+> [!NOTE]
+> **Repository Status:** This is a public showcase repository. The core source code is maintained in a private repository to protect proprietary algorithms and physics implementations.
+
+
 ## Screenshots
 ![fac](screenshots/fac.PNG)
 ![fac2](screenshots/fac2.PNG)
@@ -225,3 +229,9 @@ window.activeRobot.release();
 ```
 
 ## License
+
+## 📩 Contact & Demos
+If you are interested in a live demonstration, collaboration, or learning more about the architecture behind this platform, please reach out via GitHub Issues or contact me directly through my profile.
+
+*(Note: Live deployment links will be added here once public hosting is configured).*
+
